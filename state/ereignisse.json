@@ -1,1 +1,16 @@
-{}
+{
+ "eider-sperrwerk_aussenpegel": [
+  {
+   "t": 1796862600000,
+   "abw": 94,
+   "quelle": "gemessen"
+  }
+ ],
+ "leda-sperrwerk_unterpegel": [
+  {
+   "t": 1796862240000,
+   "abw": 75,
+   "quelle": "vorhersage"
+  }
+ ]
+}
