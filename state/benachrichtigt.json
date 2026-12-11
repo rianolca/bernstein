@@ -2,5 +2,17 @@
  "buesum_schleuse|hochwasser@499153": {
   "stufe": "gut",
   "am": 1796943531147
+ },
+ "cuxhaven_steubenhoeft|hochwasser@499165": {
+  "stufe": "gut",
+  "am": 1796990777438
+ },
+ "neuwerk_anleger|hochwasser@499165": {
+  "stufe": "gut",
+  "am": 1796990777438
+ },
+ "buesum_schleuse|hochwasser@499165": {
+  "stufe": "gut",
+  "am": 1796990777438
  }
 }

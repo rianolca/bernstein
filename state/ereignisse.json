@@ -12,5 +12,33 @@
    "abw": 75,
    "quelle": "vorhersage"
   }
+ ],
+ "bremen_oslebshausen": [
+  {
+   "t": 1796958600000,
+   "abw": 76,
+   "quelle": "gemessen"
+  }
+ ],
+ "bremen_wilhelm-kaisen-bruecke": [
+  {
+   "t": 1796957880000,
+   "abw": 77,
+   "quelle": "gemessen"
+  }
+ ],
+ "leerort": [
+  {
+   "t": 1796949600000,
+   "abw": 75,
+   "quelle": "gemessen"
+  }
+ ],
+ "leyhoern_leybucht": [
+  {
+   "t": 1796989860000,
+   "abw": 75,
+   "quelle": "vorhersage"
+  }
  ]
 }
